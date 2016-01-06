@@ -24,6 +24,26 @@ _Make border and icon of info boxes a different colour, like the orange in the i
 * **People are confused by the fact that, if they type "0" in membership contribution, they are still provided with payment options.**  
 _Solution: Do not show payment options until given value is equal or greater to 1._ 
 
+* **When you click "continue", the next page skips over the progress bar and it is hard to keep track of steps.**  
+_Solution: Make sure the progress bar is always visible._ 
 
+
+## Other Feedback
+
+* **Many users found some information to be not necessary, such as gender or even phone number.**  
+_Solution: Reconsider the need for some of the fields. Phone number could be optional if people are already providing their email._
+
+* **One user thought the progress bar was a button. "Back" link is hard to see.**  
+_Solution: Push the back link in an easier to see spot. If this is done, it could also prevent people from using the progress bar as navigation. Alternatively, rethink the progress bar so that it doesn't look button-y._  
+
+* **Form looks very serious and something associated with government/health. "Hooray!" text in the eligibility screen is incongruous with serious feel of the form.**  
+_Solution: I'm not sure if the serious/government feel of the form is a bad thing - after all, it is a political party? Main reason the user gave for this comment is the colours, which adhere to the Pirate Style Guide anyway. However, the hooray text can be changed to "Congratulations! so that it matches the feel of the form."_  
+
+
+* **Not extremely clear that the star stands for a required field. Also, most fields are required anyway.**  
+_Solution: Take away the stars and instead include "optional" next to the optional fields._  
+
+* **Not extremely clear that the star stands for a required field. Also, most fields are required anyway.**  
+_Solution: Take away the stars and instead include "optional" next to the optional fields._ 
 
 
