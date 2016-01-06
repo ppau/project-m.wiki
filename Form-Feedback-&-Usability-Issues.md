@@ -18,11 +18,8 @@ _Solution: the quick fix would be to reword the eligibility criteria to fix thes
 * **People only skim read membership entitlements without understanding much of it. Comment: "it feels like a contract or terms and conditions". There is also too much jargon.**  
 _Solution: Make text the same size as everything else and rewrite the entitlements in an easier-to-understand way, with less legal jargon._ 
 
-* **Information in info boxes is not looked at**  
+* **Information in info boxes is not looked at.**  
 _Make border and icon of info boxes a different colour, like the orange in the identity style guide (https://pirateparty.org.au/wiki/Identity_Style_Guide)_
-
-* **People only skim read membership entitlements without understanding much of it. Comment: "it feels like a contract or terms and conditions". There is also too much jargon.**  
-_Solution: Make text the same size as everything else and rewrite the entitlements in an easier-to-understand way, with less legal jargon._ 
 
 * **People are confused by the fact that, if they type "0" in membership contribution, they are still provided with payment options.**  
 _Solution: Do not show payment options until given value is equal or greater to 1._ 
