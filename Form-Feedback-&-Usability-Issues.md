@@ -37,7 +37,7 @@ _Solution: Push the back link in an easier to see spot. If this is done, it coul
 _Solution: Reconsider the need for some of the fields. Phone number could be optional if people are already providing their email._
 
 * **Form looks very serious and something associated with government/health. "Hooray!" text in the eligibility screen is incongruous with serious feel of the form.**  
-_Solution: I'm not sure if the serious/government feel of the form is a bad thing - after all, it is a political party? Main reason the user gave for this comment is the colours, which adhere to the Pirate Style Guide anyway. However, the hooray text can be changed to "Congratulations! so that it matches the feel of the form."_  
+_Solution: I'm not sure if the serious/government feel of the form is a bad thing - after all, it is a political party? Main reason the user gave for this comment is the colours, which adhere to the Pirate Style Guide anyway. However, the hooray text can be changed to "Congratulations!" so that it matches the feel of the form._  
 
 * **Not extremely clear that the star stands for a required field. Also, most fields are required anyway.**  
 _Solution: Take away the stars and instead include "optional" next to the optional fields._  
