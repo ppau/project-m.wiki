@@ -30,6 +30,8 @@ _Solution: Make sure the progress bar is always visible._
 * **One user thought the progress bar was a button. "Back" link is hard to see.**  
 _Solution: Push the back link in an easier to see spot. If this is done, it could also prevent people from using the progress bar as navigation. Alternatively, rethink the progress bar so that it doesn't look button-y._  
 
+* **A couple of people tried to use the back button in the browser, which didn't work.**  
+_Solution: Do not disable the browser back button unless it is really important. We should be able to use it to go back on every page except finish, where it would not be feasible due to the payment feature._
 
 ## Other Feedback
 
